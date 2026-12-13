@@ -23,7 +23,7 @@ jobs:
       - name: Fetch upstream script and build JP subscription
         run: |
           git clone --depth 1 https://github.com/erick-hj010/vpngate-auto-sub.git /tmp/vpngate-auto-sub
-          python3 /tmp/vpngate-auto-sub/scripts/build_clash.py --country JP --out vpngate-jp.yaml
+          python3 /tmp/vpngate-auto-sub/scripts/build_clash.py --country JP,KR --out vpngate-jp.yaml
 
       - name: Commit and push updated subscription
         run: |
